@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Folded paper document outline from Stitch myOwnScanner logo -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40.5,34.5 L58.5,34.5 L67.5,43.5 L67.5,73.5 L40.5,73.5 Z"
+        android:strokeWidth="3.3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round" />
+
+    <!-- Folded top-right corner crease -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M58.5,34.5 L58.5,43.5 L67.5,43.5"
+        android:strokeWidth="3.3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round" />
+
+    <!-- Horizontal precision scan line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,55.5 L72,55.5"
+        android:strokeWidth="3.3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+</vector>

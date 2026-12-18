@@ -1,6 +1,6 @@
 # myOwnScanner
 
-A private, 100% offline personal Android document scanner built with **Flutter (Dart)** and styled after the minimalist **myOwnScanner Design System** created in Google Stitch.
+A private, 100% offline personal Android document scanner.
 
 No subscriptions, no watermarks, no ads, and no cloud accounts — every scan, enhancement filter, PDF export, and metadata record stays locally on your device.
 
